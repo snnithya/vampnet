@@ -161,8 +161,7 @@ def _vamp(
 
     if pitch_shift_amt != 0:
         sig = shift_pitch(sig, pitch_shift_amt)
-
-    codes = interface.encode(sig)
+    codes = interface.encode(sig.float())
 
     # mask = new_vampnet_mask(
     #     interface, 
