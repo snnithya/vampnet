@@ -4,13 +4,13 @@
 		"appversion" : 		{
 			"major" : 8,
 			"minor" : 6,
-			"revision" : 4,
+			"revision" : 5,
 			"architecture" : "x64",
 			"modernui" : 1
 		}
 ,
 		"classnamespace" : "box",
-		"rect" : [ 553.0, 100.0, 1153.0, 887.0 ],
+		"rect" : [ 59.0, 119.0, 689.0, 687.0 ],
 		"bglocked" : 0,
 		"openinpresentation" : 1,
 		"default_fontsize" : 12.0,
@@ -157,7 +157,7 @@
 						"appversion" : 						{
 							"major" : 8,
 							"minor" : 6,
-							"revision" : 4,
+							"revision" : 5,
 							"architecture" : "x64",
 							"modernui" : 1
 						}
@@ -389,7 +389,7 @@
 										"appversion" : 										{
 											"major" : 8,
 											"minor" : 6,
-											"revision" : 4,
+											"revision" : 5,
 											"architecture" : "x64",
 											"modernui" : 1
 										}
@@ -929,19 +929,19 @@
 					"maxclass" : "newobj",
 					"numinlets" : 3,
 					"numoutlets" : 1,
-					"outlettype" : [ "signal" ],
+					"outlettype" : [ "" ],
 					"patcher" : 					{
 						"fileversion" : 1,
 						"appversion" : 						{
 							"major" : 8,
 							"minor" : 6,
-							"revision" : 4,
+							"revision" : 5,
 							"architecture" : "x64",
 							"modernui" : 1
 						}
 ,
 						"classnamespace" : "box",
-						"rect" : [ 606.0, 252.0, 824.0, 774.0 ],
+						"rect" : [ 34.0, 99.0, 1444.0, 849.0 ],
 						"bglocked" : 0,
 						"openinpresentation" : 0,
 						"default_fontsize" : 14.0,
@@ -969,7 +969,6 @@
 						"style" : "vi_+",
 						"subpatcher_template" : "color-temp",
 						"assistshowspatchername" : 0,
-						"visible" : 1,
 						"boxes" : [ 							{
 								"box" : 								{
 									"id" : "obj-3",
@@ -1090,9 +1089,8 @@
 								"box" : 								{
 									"id" : "obj-15",
 									"maxclass" : "newobj",
-									"numinlets" : 4,
-									"numoutlets" : 1,
-									"outlettype" : [ "signal" ],
+									"numinlets" : 3,
+									"numoutlets" : 0,
 									"patching_rect" : [ 273.5, 398.0, 176.0, 24.0 ],
 									"text" : "nn~ cat_short decode"
 								}
@@ -1213,9 +1211,9 @@
 								"box" : 								{
 									"id" : "obj-26",
 									"maxclass" : "newobj",
-									"numinlets" : 4,
-									"numoutlets" : 2,
-									"outlettype" : [ "signal", "signal" ],
+									"numinlets" : 3,
+									"numoutlets" : 1,
+									"outlettype" : [ "" ],
 									"patching_rect" : [ 26.0, 391.0, 185.0, 24.0 ],
 									"text" : "nn~ percussion decode"
 								}
@@ -2016,7 +2014,7 @@
 						"appversion" : 						{
 							"major" : 8,
 							"minor" : 6,
-							"revision" : 4,
+							"revision" : 5,
 							"architecture" : "x64",
 							"modernui" : 1
 						}
@@ -2437,7 +2435,7 @@
 						"appversion" : 						{
 							"major" : 8,
 							"minor" : 6,
-							"revision" : 4,
+							"revision" : 5,
 							"architecture" : "x64",
 							"modernui" : 1
 						}
@@ -4018,7 +4016,7 @@
 						"appversion" : 						{
 							"major" : 8,
 							"minor" : 6,
-							"revision" : 4,
+							"revision" : 5,
 							"architecture" : "x64",
 							"modernui" : 1
 						}
@@ -4930,7 +4928,7 @@
 					"numinlets" : 1,
 					"numoutlets" : 2,
 					"outlettype" : [ "", "" ],
-					"patching_rect" : [ 5397.0, 3185.350023508071899, 31.0, 42.0 ],
+					"patching_rect" : [ 5347.0, 3192.350023508071899, 31.0, 42.0 ],
 					"text" : "t s s"
 				}
 
@@ -4953,12 +4951,12 @@
 				"box" : 				{
 					"fontsize" : 4.0,
 					"id" : "obj-563",
-					"linecount" : 5,
+					"linecount" : 4,
 					"maxclass" : "message",
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 5373.000160127878189, 3381.000100761651993, 71.0, 36.0 ],
+					"patching_rect" : [ 5366.000160127878189, 3381.000100761651993, 78.0, 31.0 ],
 					"text" : "/Users/weiluge/vampnet/unloop/.gradio/3335dd85bd6f049272597bf89442f0a651eaa8166b71fb915f9dc15a3cf7fe84/audio.wav"
 				}
 
@@ -4983,7 +4981,7 @@
 					"maxclass" : "comment",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 5207.0, 3410.0, 154.0, 73.0 ],
+					"patching_rect" : [ 5167.0, 3411.166768789291382, 154.0, 73.0 ],
 					"text" : "send a \"cleanup\" message to the server, so the file can be cleaned up"
 				}
 
@@ -5023,7 +5021,7 @@
 						"appversion" : 						{
 							"major" : 8,
 							"minor" : 6,
-							"revision" : 4,
+							"revision" : 5,
 							"architecture" : "x64",
 							"modernui" : 1
 						}
@@ -5191,7 +5189,7 @@
 						"appversion" : 						{
 							"major" : 8,
 							"minor" : 6,
-							"revision" : 4,
+							"revision" : 5,
 							"architecture" : "x64",
 							"modernui" : 1
 						}
@@ -5907,7 +5905,7 @@
 						"appversion" : 						{
 							"major" : 8,
 							"minor" : 6,
-							"revision" : 4,
+							"revision" : 5,
 							"architecture" : "x64",
 							"modernui" : 1
 						}
@@ -6746,7 +6744,7 @@
 						"appversion" : 						{
 							"major" : 8,
 							"minor" : 6,
-							"revision" : 4,
+							"revision" : 5,
 							"architecture" : "x64",
 							"modernui" : 1
 						}
@@ -6958,7 +6956,7 @@
 						"appversion" : 						{
 							"major" : 8,
 							"minor" : 6,
-							"revision" : 4,
+							"revision" : 5,
 							"architecture" : "x64",
 							"modernui" : 1
 						}
@@ -7249,7 +7247,7 @@
 					"numinlets" : 0,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 5076.0, 2593.5, 97.0, 42.0 ],
+					"patching_rect" : [ 5076.0, 2568.0, 97.0, 42.0 ],
 					"text" : "r #0-sketchfile"
 				}
 
@@ -7337,7 +7335,7 @@
 					"numinlets" : 4,
 					"numoutlets" : 4,
 					"outlettype" : [ "", "", "", "" ],
-					"patching_rect" : [ 5088.0, 2897.5, 135.0, 42.0 ],
+					"patching_rect" : [ 5088.0, 2874.0, 135.0, 42.0 ],
 					"text" : "route osc to-auto to-text"
 				}
 
@@ -7880,7 +7878,7 @@
 						"appversion" : 						{
 							"major" : 8,
 							"minor" : 6,
-							"revision" : 4,
+							"revision" : 5,
 							"architecture" : "x64",
 							"modernui" : 1
 						}
@@ -8787,7 +8785,7 @@
 					"numinlets" : 0,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 4984.0, 2961.5, 93.0, 25.0 ],
+					"patching_rect" : [ 4949.0, 2952.0, 93.0, 25.0 ],
 					"text" : "r #0-udpsend"
 				}
 
@@ -8981,7 +8979,7 @@
 					"numinlets" : 1,
 					"numoutlets" : 2,
 					"outlettype" : [ "float", "bang" ],
-					"patching_rect" : [ 5136.0, 2109.5, 109.0, 42.0 ],
+					"patching_rect" : [ 5110.0, 2129.0, 109.0, 42.0 ],
 					"text" : "buffer~ #0-writer"
 				}
 
@@ -9193,7 +9191,7 @@
 						"appversion" : 						{
 							"major" : 8,
 							"minor" : 6,
-							"revision" : 4,
+							"revision" : 5,
 							"architecture" : "x64",
 							"modernui" : 1
 						}
@@ -9857,7 +9855,7 @@
 					"numinlets" : 2,
 					"numoutlets" : 2,
 					"outlettype" : [ "", "" ],
-					"patching_rect" : [ 5396.0, 3121.5, 46.0, 42.0 ],
+					"patching_rect" : [ 5396.0, 3095.580407559871674, 46.0, 42.0 ],
 					"text" : "route 0"
 				}
 
@@ -9989,7 +9987,7 @@
 					"numinlets" : 1,
 					"numoutlets" : 2,
 					"outlettype" : [ "float", "bang" ],
-					"patching_rect" : [ 5396.0, 3253.5, 103.0, 42.0 ],
+					"patching_rect" : [ 5396.0, 3262.345939576625824, 103.0, 42.0 ],
 					"text" : "buffer~ #0-buf1"
 				}
 
@@ -10002,7 +10000,7 @@
 					"numinlets" : 1,
 					"numoutlets" : 2,
 					"outlettype" : [ "", "" ],
-					"patching_rect" : [ 5397.0, 3157.200047016143799, 126.0, 42.0 ],
+					"patching_rect" : [ 5396.0, 3150.552788525819778, 126.0, 42.0 ],
 					"text" : "unpack audio1 audio2"
 				}
 
@@ -10015,7 +10013,7 @@
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 4916.0, 3037.5, 226.0, 92.0 ],
+					"patching_rect" : [ 4867.0, 3079.0, 226.0, 92.0 ],
 					"text" : "/process 7671 vampnet /Users/weiluge/vampnet/unloop/max/audio/#01in.wav cat-concat 10 0.2 1501 10000. 1 0.15 64 1 0 32 1. 0. 0. 1"
 				}
 
@@ -10028,7 +10026,7 @@
 					"numinlets" : 1,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 5396.0, 2997.5, 97.0, 42.0 ],
+					"patching_rect" : [ 5396.0, 2983.0, 97.0, 42.0 ],
 					"text" : "udpreceive 8003"
 				}
 
@@ -10040,7 +10038,7 @@
 					"maxclass" : "newobj",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 5088.0, 3001.5, 135.0, 42.0 ],
+					"patching_rect" : [ 5104.0, 3049.0, 135.0, 42.0 ],
 					"text" : "udpsend localhost 8001"
 				}
 
@@ -10057,7 +10055,7 @@
 						"appversion" : 						{
 							"major" : 8,
 							"minor" : 6,
-							"revision" : 4,
+							"revision" : 5,
 							"architecture" : "x64",
 							"modernui" : 1
 						}
@@ -10897,7 +10895,7 @@
 						"appversion" : 						{
 							"major" : 8,
 							"minor" : 6,
-							"revision" : 4,
+							"revision" : 5,
 							"architecture" : "x64",
 							"modernui" : 1
 						}
@@ -11572,7 +11570,7 @@
 						"appversion" : 						{
 							"major" : 8,
 							"minor" : 6,
-							"revision" : 4,
+							"revision" : 5,
 							"architecture" : "x64",
 							"modernui" : 1
 						}
@@ -11978,7 +11976,7 @@
 						"appversion" : 						{
 							"major" : 8,
 							"minor" : 6,
-							"revision" : 4,
+							"revision" : 5,
 							"architecture" : "x64",
 							"modernui" : 1
 						}
@@ -13544,7 +13542,7 @@
 						"appversion" : 						{
 							"major" : 8,
 							"minor" : 6,
-							"revision" : 4,
+							"revision" : 5,
 							"architecture" : "x64",
 							"modernui" : 1
 						}
@@ -13975,7 +13973,7 @@
 						"appversion" : 						{
 							"major" : 8,
 							"minor" : 6,
-							"revision" : 4,
+							"revision" : 5,
 							"architecture" : "x64",
 							"modernui" : 1
 						}
@@ -14776,6 +14774,7 @@
 			}
 , 			{
 				"box" : 				{
+					"alpha" : 0.0,
 					"autofit" : 1,
 					"forceaspect" : 1,
 					"id" : "obj-296",
@@ -14792,6 +14791,7 @@
 			}
 , 			{
 				"box" : 				{
+					"alpha" : 0.0,
 					"autofit" : 1,
 					"forceaspect" : 1,
 					"id" : "obj-326",
@@ -16325,7 +16325,7 @@
 , 			{
 				"patchline" : 				{
 					"destination" : [ "obj-101", 0 ],
-					"order" : 1,
+					"order" : 0,
 					"source" : [ "obj-192", 0 ]
 				}
 
@@ -16333,7 +16333,7 @@
 , 			{
 				"patchline" : 				{
 					"destination" : [ "obj-134", 1 ],
-					"order" : 0,
+					"order" : 1,
 					"source" : [ "obj-192", 0 ]
 				}
 
@@ -19225,21 +19225,21 @@
 ,
 		"dependency_cache" : [ 			{
 				"name" : "FileIO.maxpat",
-				"bootpath" : "~/vampnet/unloop/max",
+				"bootpath" : "~/Projects/vampnet/unloop/max",
 				"patcherrelativepath" : ".",
 				"type" : "JSON",
 				"implicit" : 1
 			}
 , 			{
 				"name" : "MIDI-Ctrl-Mapping.maxpat",
-				"bootpath" : "~/vampnet/unloop/max",
+				"bootpath" : "~/Projects/vampnet/unloop/max",
 				"patcherrelativepath" : ".",
 				"type" : "JSON",
 				"implicit" : 1
 			}
 , 			{
 				"name" : "MeowIN_UI.maxpat",
-				"bootpath" : "~/vampnet/unloop/max",
+				"bootpath" : "~/Projects/vampnet/unloop/max",
 				"patcherrelativepath" : ".",
 				"type" : "JSON",
 				"implicit" : 1
@@ -19249,36 +19249,8 @@
 				"type" : "iLaX"
 			}
 , 			{
-				"name" : "black-cat-playing-a-contrabass.png",
-				"bootpath" : "~/vampnet/unloop/max/media",
-				"patcherrelativepath" : "./media",
-				"type" : "PNG",
-				"implicit" : 1
-			}
-, 			{
-				"name" : "black-cat-playing-a-violin.png",
-				"bootpath" : "~/vampnet/unloop/max/media",
-				"patcherrelativepath" : "./media",
-				"type" : "PNG",
-				"implicit" : 1
-			}
-, 			{
-				"name" : "black-cat-playing-an-instrument.png",
-				"bootpath" : "~/vampnet/unloop/max/media",
-				"patcherrelativepath" : "./media",
-				"type" : "PNG",
-				"implicit" : 1
-			}
-, 			{
-				"name" : "black-cat-wearing-sunglasses.png",
-				"bootpath" : "~/vampnet/unloop/max/media",
-				"patcherrelativepath" : "./media",
-				"type" : "PNG",
-				"implicit" : 1
-			}
-, 			{
 				"name" : "catinsky_cpci_demo.maxpat",
-				"bootpath" : "~/vampnet/unloop/max",
+				"bootpath" : "~/Projects/vampnet/unloop/max",
 				"patcherrelativepath" : ".",
 				"type" : "JSON",
 				"implicit" : 1
@@ -19290,13 +19262,6 @@
 				"implicit" : 1
 			}
 , 			{
-				"name" : "download-2.png",
-				"bootpath" : "~/vampnet/unloop/max/media",
-				"patcherrelativepath" : "./media",
-				"type" : "PNG",
-				"implicit" : 1
-			}
-, 			{
 				"name" : "drumLoop.aif",
 				"bootpath" : "C74:/media/msp",
 				"type" : "AIFF",
@@ -19304,16 +19269,9 @@
 			}
 , 			{
 				"name" : "dry-wet.maxpat",
-				"bootpath" : "~/vampnet/unloop/max",
+				"bootpath" : "~/Projects/vampnet/unloop/max",
 				"patcherrelativepath" : ".",
 				"type" : "JSON",
-				"implicit" : 1
-			}
-, 			{
-				"name" : "emoji-mashup-2.png",
-				"bootpath" : "~/vampnet/catinloop/max/catinloopAPP/media",
-				"patcherrelativepath" : "../../catinloop/max/catinloopAPP/media",
-				"type" : "PNG",
 				"implicit" : 1
 			}
 , 			{
@@ -19330,7 +19288,7 @@
 			}
 , 			{
 				"name" : "meowinputs.maxpat",
-				"bootpath" : "~/vampnet/unloop/max",
+				"bootpath" : "~/Projects/vampnet/unloop/max",
 				"patcherrelativepath" : ".",
 				"type" : "JSON",
 				"implicit" : 1
@@ -19341,7 +19299,7 @@
 			}
 , 			{
 				"name" : "vampnet-ui.maxpat",
-				"bootpath" : "~/vampnet/unloop/max",
+				"bootpath" : "~/Projects/vampnet/unloop/max",
 				"patcherrelativepath" : ".",
 				"type" : "JSON",
 				"implicit" : 1

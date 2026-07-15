@@ -13,6 +13,22 @@ license: cc-by-nc-4.0
 
 # VampNet
 
+# Table of contents
+
+- [setting up](#setting-up)
+- [programmatic usage](#programmatic-usage)
+- [launching the web app](#launching-the-web-app)
+- [training / fine-tuning](#training--fine-tuning)
+  - [training a model](#training-a-model)
+  - [debugging training](#debugging-training)
+  - [fine-tuning](#fine-tuning)
+- [exporting your model](#exporting-your-model)
+- [unloop](#unloop)
+- [token telephone](#token-telephone)
+- [a note on argbind](#a-note-on-argbind)
+- [take a look at the pretrained models](#take-a-look-at-the-pretrained-models)
+- [licensing for pretrained models](#licensing-for-pretrained-models)
+
 ## setting up
 
 python 3.9-3.11 works well. (for example, using conda)
@@ -78,7 +94,7 @@ output_signal.write("scratch/output.wav")
 ```
 
 
-## Launching the Gradio Interface
+# Launching the Web app
 You can launch a gradio UI to play with vampnet. 
 
 ```bash
@@ -115,17 +131,21 @@ To debug training, it's easier to debug with 1 gpu and 0 workers
 CUDA_VISIBLE_DEVICES=0 python -m pdb scripts/exp/train.py --args.load conf/vampnet.yml --save_path /path/to/checkpoints --num_workers 0
 ```
 
-## Fine-tuning
-To fine-tune a model, use the script in `scripts/exp/fine_tune.py` to generate 3 configuration files: `c2f.yml`, `coarse.yml`, and `interface.yml`. 
-The first two are used to fine-tune the coarse and fine models, respectively. The last one is used to launch the gradio interface.
+# Fine-tuning
 
+To fine-tune a model, use the script in `scripts/exp/fine_tune.py` 
+
+for an audio folder
+```bash
+python scripts/exp/fine_tune.py /path/to/audio/folder <fine_tune_name> <path to save runs or checkpoints>
+```
+
+for multiple files
 ```bash
 python scripts/exp/fine_tune.py "/path/to/audio1.mp3 /path/to/audio2/ /path/to/audio3.wav" <fine_tune_name>
 ```
 
-This will create a folder under `conf/<fine_tune_name>/` with the 3 configuration files.
-
-The save_paths will be set to `runs/<fine_tune_name>/coarse` and `runs/<fine_tune_name>/c2f`. 
+This creates configuration files for a fine tuning train job. The save_paths will be set to `runs/<fine_tune_name>/coarse` and `runs/<fine_tune_name>/c2f`. 
 
 launch the coarse job: 
 ```bash
@@ -138,6 +158,43 @@ launch the c2f job:
 ```bash
 python  scripts/exp/train.py --args.load conf/generated/<fine_tune_name>/c2f.yml 
 ```
+
+# Resuming a Training/Finetuning Job from checkpoint. 
+
+To resume from checkpoint, use the `--resume` flag and the `--save_path` to point to the checkpoint you want to resume from.
+```bash
+python scripts/exp/train.py --args.load conf/generated/steve/coarse.yml --save_path runs/steve/coarse --resume
+```
+
+# Exporting your model
+
+Once your model has been fine-tuned, you can export it to a HuggingFace model. 
+
+In order to use your model in `app.py`, you will need to export it to HuggingFace.
+
+**NOTE**: In order to export, you will need a [huggingface account](https://huggingface.co/).
+
+Now, log in to huggingface using the command line:
+```bash
+huggingface-cli login
+```
+
+replace the contents of the file named `./DEFAULT_HF_MODEL_REPO` with your `<HUGGINGFACE_USERNAME>/vampnet`. A model repo will be automatically created for you with `export.py`. The default is `hugggof/vampnet`. 
+
+for example, if my username is `hugggof`, I would run the following command:`
+```bash
+echo 'hugggof/vampnet' > ./DEFAULT_HF_MODEL_REPO
+```
+
+Now, run the following command to export your model (replace `<your_finetuned_model_name>` with the name of your model):
+
+```bash
+python scripts/exp/export.py --name <your_finetuned_model_name> --model latest
+```
+
+Once that's done, your model should appear on the list of available models in the gradio interface.
+Simply run `python app.py` and select your model from the dropdown list.
+
 
 # Unloop
 
